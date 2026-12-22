@@ -2,15 +2,15 @@
 
 Workspace multi-akun Muse lintas platform untuk **macOS (Apple Silicon)**, **Windows (64-bit)**, **Android (APK)**, dan **VPS Linux 24/7**.
 
-## 📦 Download Terbaru (v1.2.3)
+## 📦 Download Terbaru (v1.2.4)
 
 | Platform | File | Download |
 | --- | --- | --- |
-| **macOS (Apple Silicon)** | `MusPro.Hub-1.2.3-arm64.dmg` | [Unduh macOS (.dmg)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.3/MusPro.Hub-1.2.3-arm64.dmg) |
-| **Windows (64-bit)** | `MusPro.Hub.Setup.1.2.3.exe` | [Unduh Windows (.exe)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.3/MusPro.Hub.Setup.1.2.3.exe) |
-| **Android** | `MusPro-Hub-1.2.3-android.apk` | [Unduh Android (.apk)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.3/MusPro-Hub-1.2.3-android.apk) |
-| **VPS Linux (24/7)** | `MusPro-Hub-1.2.3-vps.tar.gz` | [Cara pasang di VPS](#%EF%B8%8F-pasang-di-vps-sendiri-247) |
-| **Checksum** | `SHA256SUMS-1.2.3.txt` | [Lihat SHA-256](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.3/SHA256SUMS-1.2.3.txt) |
+| **macOS (Apple Silicon)** | `MusPro.Hub-1.2.4-arm64.dmg` | [Unduh macOS (.dmg)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.4/MusPro.Hub-1.2.4-arm64.dmg) |
+| **Windows (64-bit)** | `MusPro.Hub.Setup.1.2.4.exe` | [Unduh Windows (.exe)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.4/MusPro.Hub.Setup.1.2.4.exe) |
+| **Android** | `MusPro-Hub-1.2.4-android.apk` | [Unduh Android (.apk)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.4/MusPro-Hub-1.2.4-android.apk) |
+| **VPS Linux (24/7)** | `MusPro-Hub-1.2.4-vps.tar.gz` | [Cara pasang di VPS](#%EF%B8%8F-pasang-di-vps-sendiri-247) |
+| **Checksum** | `SHA256SUMS-1.2.4.txt` | [Lihat SHA-256](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.4/SHA256SUMS-1.2.4.txt) |
 
 👉 Lihat catatan rilis lengkap di halaman [Releases](https://github.com/muspro-hub/MusPro-Hub/releases).
 
