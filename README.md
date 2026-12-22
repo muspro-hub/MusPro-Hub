@@ -2,14 +2,14 @@
 
 Workspace multi-akun Muse lintas platform untuk **macOS (Apple Silicon)**, **Windows (64-bit)**, dan **Android (APK)**.
 
-## 📦 Download Terbaru (v1.2.1)
+## 📦 Download Terbaru (v1.2.2)
 
 | Platform | File | Download |
 | --- | --- | --- |
-| **macOS (Apple Silicon)** | `MusPro.Hub-1.2.1-arm64.dmg` | [Unduh macOS (.dmg)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.1/MusPro.Hub-1.2.1-arm64.dmg) |
-| **Windows (64-bit)** | `MusPro.Hub.Setup.1.2.1.exe` | [Unduh Windows (.exe)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.1/MusPro.Hub.Setup.1.2.1.exe) |
-| **Android** | `MusPro-Hub-1.2.1-android.apk` | [Unduh Android (.apk)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.1/MusPro-Hub-1.2.1-android.apk) |
-| **Checksum** | `SHA256SUMS-1.2.1.txt` | [Lihat SHA-256](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.1/SHA256SUMS-1.2.1.txt) |
+| **macOS (Apple Silicon)** | `MusPro.Hub-1.2.2-arm64.dmg` | [Unduh macOS (.dmg)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.2/MusPro.Hub-1.2.2-arm64.dmg) |
+| **Windows (64-bit)** | `MusPro.Hub.Setup.1.2.2.exe` | [Unduh Windows (.exe)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.2/MusPro.Hub.Setup.1.2.2.exe) |
+| **Android** | `MusPro-Hub-1.2.2-android.apk` | [Unduh Android (.apk)](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.2/MusPro-Hub-1.2.2-android.apk) |
+| **Checksum** | `SHA256SUMS-1.2.2.txt` | [Lihat SHA-256](https://github.com/muspro-hub/MusPro-Hub/releases/download/MusPro-Hub-v1.2.2/SHA256SUMS-1.2.2.txt) |
 
 👉 Lihat catatan rilis lengkap di halaman [Releases](https://github.com/muspro-hub/MusPro-Hub/releases).
 
