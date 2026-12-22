@@ -23,7 +23,7 @@ Workspace multi-akun Muse lintas platform untuk **macOS (Apple Silicon)**, **Win
 - **Proxy Global, Per-Akun, & Proxy Massal** (`SOCKS5` + Auth, `HTTP/HTTPS`, WireGuard `.conf`, SSH Tunnel) + **Cek Semua IP/Kuota** (beberapa akun sekaligus) & Mode Direct
 - **Spoofing Zona Waktu, Wilayah, & Bahasa** native di engine Chromium
 - **Broadcast Side-by-Side**, **Galeri Media + Unduh ZIP**, Library Prompt/Skill, & **Grup Multi-AI** dengan Preset 1-Klik (Parallel, Review, Relay, Debate, **Diskusi Bebas N Ronde**) + **@mention** akun
-- **Auto-Sleep Akun (Mode Hemat RAM)**, **Multi-Server Switcher**, **Log Aktivitas & Statistik Harian**
+- **Auto-Sleep Akun (Mode Hemat RAM)** + penanda **Browser aktif** di kartu akun, **Multi-Server Switcher**, **Log Aktivitas & Statistik Harian**
 - **Backup Terenkripsi** (`.mhb`) AES-256-GCM & **Laporan/Auto-Alert Telegram**
 
 ## 🛠️ Catatan Instalasi
