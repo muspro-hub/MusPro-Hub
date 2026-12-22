@@ -19,8 +19,8 @@ Workspace multi-akun Muse lintas platform untuk **macOS (Apple Silicon)**, **Win
 - **Batch Prompt Queue (Antrean Massal)** — kirim 10–50 prompt sekaligus dibagi otomatis ke akun aktif
 - **Mode Teks Hemat Data** (gambar, video asli, lampiran file, riwayat offline SQLite & pencarian global `⌘K` / `Ctrl+K`)
 - **Browser Muse dari Mode Teks** — buka browser Muse sebagai popup interaktif 1 tap tanpa pindah ke tampilan asli
-- **Live View (Tampilan Asli)** ramah layar sentuh Android & iOS + bar keyboard (Paste, Tab, Enter, Hapus, Esc)
-- **Proxy Global, Per-Akun, & Proxy Massal** (`SOCKS5` + Auth, `HTTP/HTTPS`, WireGuard `.conf`, SSH Tunnel) + **Cek Semua IP/Kuota** & Mode Direct
+- **Live View (Tampilan Asli)** ramah layar sentuh Android & iOS + bar keyboard (Paste, Tab, Enter, Hapus, Esc), tersambung ulang otomatis setelah pindah tab
+- **Proxy Global, Per-Akun, & Proxy Massal** (`SOCKS5` + Auth, `HTTP/HTTPS`, WireGuard `.conf`, SSH Tunnel) + **Cek Semua IP/Kuota** (beberapa akun sekaligus) & Mode Direct
 - **Spoofing Zona Waktu, Wilayah, & Bahasa** native di engine Chromium
 - **Broadcast Side-by-Side**, **Galeri Media + Unduh ZIP**, Library Prompt/Skill, & **Grup Multi-AI** dengan Preset 1-Klik (Parallel, Review, Relay, Debate, **Diskusi Bebas N Ronde**) + **@mention** akun
 - **Auto-Sleep Akun (Mode Hemat RAM)**, **Multi-Server Switcher**, **Log Aktivitas & Statistik Harian**
